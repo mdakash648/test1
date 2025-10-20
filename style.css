@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 15px;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.checkbox-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.checkbox-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.checkbox-item.checked {
+    background-color: #4CAF50;
+    color: white;
+    border-color: #45a049;
+}
+
+.checkbox-item.unchecked {
+    background-color: #f44336;
+    color: white;
+    border-color: #da190b;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.false-checkboxes-section {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.false-checkboxes-section h2 {
+    color: #856404;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.false-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.false-number {
+    background-color: #f44336;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    border: 2px solid #da190b;
+}
+
+.false-number:hover {
+    background-color: #da190b;
+    transform: scale(1.05);
+    transition: all 0.2s ease;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .checkbox-grid {
+        grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+        gap: 10px;
+    }
+    
+    .checkbox-item {
+        padding: 10px;
+    }
+    
+    .checkbox-item label {
+        font-size: 14px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+}
